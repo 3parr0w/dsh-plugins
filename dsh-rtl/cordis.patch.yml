@@ -1,0 +1,9 @@
+# Bundle layer for @local/dsh-rtl.
+#
+# A bundle patch is a list of Loader patch entries applied after the profile's
+# own layers. The single row below inserts the plugin into the Web client
+# composition; the browser half loads from the package's `./client` export and
+# the host half (`index.js`) is an empty body. No configuration is read.
+- insert:
+    - id: dsh-rtl
+      name: '@local/dsh-rtl'

@@ -1,0 +1,45 @@
+{
+  "name": "@local/dsh-mcp-access-gate",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "description": "Keeps MCP servers and optional Jira, Figma, computer-use, and Web tool definitions out of model requests by default, with a per-session control beside the model selector and an explicit approval request when the agent needs one.",
+  "keywords": [
+    "dsh-plugin",
+    "mcp",
+    "tools",
+    "context",
+    "approval"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.1"
+  },
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node test/plugin.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": false
+    }
+  }
+}

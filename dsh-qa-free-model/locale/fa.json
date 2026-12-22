@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "QA free models",
+    "description": "Starts every QA-preset Session on Google's Gemma 4 26B A4B (free) from OpenRouter, and records it as an ordinary per-Session model selection, so the choice stays visible and switchable. It reads images, so QA can review the screenshots it takes. A Session that already records a model choice, and every Session on another preset, is left alone. If the OpenRouter catalog no longer lists the model, the Session keeps its default instead of failing.",
+    "detail": "docs/DETAIL.md"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tool access gate",
+    "description": "Keeps optional tool definitions out of model requests by default: MCP servers and the Jira, Figma, computer-use, and Web tool groups. Click the Tools control beside the model selector to open a floating popover and enable items for the current session; preset-mounted servers such as Playwright in QA sessions are included. The agent can request permission with tool_access when a task needs an item. Approval uses the normal approval card. Core work tools and MCP server processes are unchanged; turning the plugin off restores DSH's normal tool behavior."
+  }
+}

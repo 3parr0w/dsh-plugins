@@ -1,0 +1,56 @@
+{
+  "name": "@dsh-local/view-be2bc498-67b4-46d9-a75b-df8303ad7958",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shows actual recorded token usage for every session, broken down by model, in a standalone left-sidebar page.",
+  "keywords": [
+    "dsh-plugin",
+    "token-usage",
+    "sessions",
+    "models"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "src",
+    "lib/client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "scripts",
+    "test"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node test/usage.test.mjs && node test/periods.test.mjs && node test/grouping.test.mjs && node test/providers.test.mjs",
+    "check": "node scripts/check-package.mjs"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-client-ui-session",
+        "@deepseek-ai/dsh-client-ui-layout"
+      ]
+    }
+  }
+}

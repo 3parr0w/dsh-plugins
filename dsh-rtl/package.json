@@ -1,0 +1,47 @@
+{
+  "name": "@local/dsh-rtl",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Persian readability for the Harness Web GUI: bundles the Vazirmatn font app-wide (good Persian and Latin) and keeps mixed Persian/English text bidi-correct, without mirroring the layout.",
+  "keywords": [
+    "dsh-plugin",
+    "persian",
+    "farsi",
+    "vazirmatn",
+    "vazir",
+    "font",
+    "bidi",
+    "rtl"
+  ],
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "lib/client.js",
+    "fonts/*.woff2",
+    "fonts/OFL.txt",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "test": "node test/client.test.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  }
+}

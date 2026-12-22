@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Off-peak discount badge",
+    "description": "Shows a small badge at the left of the conversation header, before the session title: green with the time left while DeepSeek's 50% off-peak rate runs, grey during the full-price peak blocks (Monday to Friday 01:00-04:00 and 06:00-10:00 UTC). Hovering it names the local time the current rate ends. It reads the local clock, needs no network access, and stores nothing.",
+    "detail": "docs/DETAIL.md"
+  }
+}

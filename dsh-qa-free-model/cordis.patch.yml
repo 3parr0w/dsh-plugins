@@ -1,0 +1,14 @@
+# Start every QA-preset Session on Google's Gemma 4 26B A4B (free).
+# It reads images, which QA needs for screenshot review.
+# One candidate, so the behavior is predictable: if the openrouter catalog no longer
+# lists it, QA Sessions keep their default instead of silently moving to another model.
+# Add ids under `models` (first available wins) to declare fallbacks.
+- insert:
+    - id: qa-free-model
+      name: '@local/dsh-qa-free-model'
+      config:
+        presetId: qa
+        provider: openrouter
+        models:
+          - 'google/gemma-4-26b-a4b-it:free'
+        log: true

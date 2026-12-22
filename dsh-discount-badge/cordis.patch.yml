@@ -1,0 +1,8 @@
+# Bundle layer for @local/dsh-discount-badge.
+#
+# One row: the browser half loads from the package's `./client` export and
+# draws the badge in `conversation.header.leading`; the host half
+# (`index.js`) is an empty body. No configuration is read.
+- insert:
+    - id: dsh-discount-badge
+      name: '@local/dsh-discount-badge'

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Persian font & bidi",
+    "description": "Persian readability for the Web GUI: the app-wide font becomes Vazirmatn (good Persian and Latin, bundled offline) and mixed Persian/English chat text keeps its correct direction. The layout itself stays left-to-right."
+  }
+}

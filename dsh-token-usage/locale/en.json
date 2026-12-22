@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Token usage by model",
+    "description": "Adds a Token usage entry to the left sidebar. Its standalone page lists every session and shows each model used in that session with provider-reported input, output, cache read and cache write tokens. Counts come only from usage already recorded in DSH's session log, update as sessions continue, and need no separate storage. Failed attempts and retries count when they recorded usage. Turning the plugin off removes its page and sidebar entry."
+  }
+}

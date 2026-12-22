@@ -1,0 +1,5 @@
+# MCP access gate: one Host row mounts the Host plugin and its Web client
+# contribution. MCP servers keep their own rows and configurations unchanged.
+- insert:
+    - id: mcp-access-gate
+      name: '@local/dsh-mcp-access-gate'

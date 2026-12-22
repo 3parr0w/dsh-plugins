@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none" role="img" aria-label="Token usage by model">
+  <path d="M6 30.25h24" stroke="#7D9AB3" stroke-width="2.25" stroke-linecap="round"/>
+  <path d="M11.25 26.5v-6.2" stroke="#326FAE" stroke-width="4.25" stroke-linecap="round"/>
+  <circle cx="11.25" cy="16.25" r="2.6" fill="#E5A33D"/>
+  <path d="M18 26.5V15.25" stroke="#2579A8" stroke-width="4.25" stroke-linecap="round"/>
+  <circle cx="18" cy="10.35" r="2.6" fill="#E5A33D"/>
+  <path d="M24.75 26.5V10.1" stroke="#168F86" stroke-width="4.25" stroke-linecap="round"/>
+  <circle cx="24.75" cy="5.2" r="2.6" fill="#E5A33D"/>
+  <circle cx="11.25" cy="16.25" r="1.05" fill="#FFF3D8"/>
+  <circle cx="18" cy="10.35" r="1.05" fill="#FFF3D8"/>
+  <circle cx="24.75" cy="5.2" r="1.05" fill="#FFF3D8"/>
+</svg>
