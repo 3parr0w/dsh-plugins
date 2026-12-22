@@ -1,5 +1,7 @@
 # @local/dsh-rtl
 
+![Illustrative preview of mixed Persian and English text rendered in the DSH Web GUI with the Vazirmatn font](docs/readme-preview.png)
+
 Persian readability for the DeepSeek Harness Web GUI: the app's text font
 becomes **Vazirmatn** (good Persian and a well-matched Latin cut), and mixed
 Persian/English content keeps its correct per-paragraph direction. The layout

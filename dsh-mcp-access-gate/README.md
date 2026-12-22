@@ -1,5 +1,7 @@
 # Tool access gate
 
+![Illustrative preview of the tool access popover with MCP servers and optional tool groups](docs/readme-preview.png)
+
 MCP clients and optional DSH plugins register their tools globally, so the full JSON schema of every tool is normally sent with every model request. This plugin keeps optional tool definitions out of each session by default.
 
 ## Use

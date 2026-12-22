@@ -1,5 +1,7 @@
 # Off-peak discount badge
 
+![Illustrative preview of the off-peak discount badge in both its active and peak-hours states](docs/readme-preview.png)
+
 A small pill in the conversation header that answers one question at a glance:
 **is DeepSeek's 50% off-peak rate running right now, and how long is left?**
 

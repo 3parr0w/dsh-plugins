@@ -1,5 +1,7 @@
 # Token usage by model
 
+![Illustrative preview of the Token usage page with provider totals and per-session model rows](docs/readme-preview.png)
+
 Adds a **Token usage** entry to the left sidebar and a standalone main-area page that shows actual recorded token consumption for every session in this DSH profile.
 
 ## What the page shows

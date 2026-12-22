@@ -1,5 +1,7 @@
 # dsh-qa-free-model
 
+![Illustrative preview of a new QA session with the free Google Gemma OpenRouter model selected](docs/readme-preview.png)
+
 A Host-only DSH bundle that starts every **QA** preset Session on a free
 OpenRouter model, and leaves every other Session alone.
 
