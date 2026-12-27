@@ -33,9 +33,6 @@
     "test": "node test/schedule.test.mjs",
     "check-schedule": "node scripts/check-schedule.mjs"
   },
-  "engines": {
-    "dsh": "^0.3.0-rc.1"
-  },
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"

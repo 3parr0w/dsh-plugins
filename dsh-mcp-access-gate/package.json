@@ -27,9 +27,6 @@
     "docs",
     "README.md"
   ],
-  "engines": {
-    "dsh": "^0.3.0-rc.1"
-  },
   "scripts": {
     "build": "node scripts/build-client.mjs",
     "test": "node test/plugin.test.mjs"
