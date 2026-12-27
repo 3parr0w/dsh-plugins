@@ -125,7 +125,8 @@ window.__ModuleLoader__.load({
 		  position: fixed;
 		  z-index: 1200;
 		  box-sizing: border-box;
-		  width: min(360px, calc(100vw - 24px));
+		  --panel-width: min(360px, calc(100vw - 24px));
+		  width: var(--panel-width);
 		  max-height: min(460px, calc(100dvh - 24px));
 		  overflow-x: hidden;
 		  overflow-y: auto;
@@ -141,6 +142,7 @@ window.__ModuleLoader__.load({
 		  bottom: 120px;
 		  bottom: calc(anchor(top) + 10px);
 		  left: 50%;
+		  left: clamp(12px + var(--panel-width) / 2, anchor(center, 50%), 100% - 12px - var(--panel-width) / 2);
 		  transform: translateX(-50%);
 		  outline: none;
 		  --dsh-scrollbar-thumb: var(--dsw-alias-scrollbar-bg-l2);
